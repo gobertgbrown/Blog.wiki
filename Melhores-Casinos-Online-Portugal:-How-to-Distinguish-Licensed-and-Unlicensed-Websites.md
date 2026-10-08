@@ -15,7 +15,7 @@ Why Authorization Matters
 Regulatory authorization creates a framework for consumer protection and operator responsibilities.
 
 Requirements can relate to identity verification, responsible gambling, technical systems, financial procedures, and other areas.
-[text](url)
+
 For anyone researching melhores casinos online Portugal, licensing is therefore an important subject to understand.
 
 Why Website Design Is Not Enough
